@@ -12,7 +12,8 @@ import {
   ChevronRight,
   BookOpen,
   RefreshCw,
-  FolderGit2
+  FolderGit2,
+  Store
 } from 'lucide-react'
 import { cn } from '@renderer/lib/utils'
 import { CollapsibleNavGroup } from './CollapsibleNavGroup'
@@ -38,6 +39,7 @@ const resourceNav: NavItem[] = [
 ]
 
 const otherNav: NavItem[] = [
+  { id: 'hub', label: 'Hub', icon: Store },
   { id: 'instructions', label: 'Instructions', icon: BookOpen }
 ]
 

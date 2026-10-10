@@ -8,6 +8,7 @@ export type PageId =
   | 'subagents'
   | 'mcps'
   | 'repositories'
+  | 'hub'
   | 'settings'
   | 'instructions'
   | 'about'

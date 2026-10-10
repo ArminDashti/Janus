@@ -1,8 +1,14 @@
 ---
-description: After every task in janus, rebuild and update the local Janus install so the latest changes are live
+description: >-
+  After every task in janus, rebuild and update the local Janus install so the latest changes are live
 alwaysApply: true
+metadata:
+  version: 1.0.0
+  author: "Armin Dashti"
+  tags: []
+  last_updated: "2026-10-10 09:47:26"
+  uuid: 8f91bcc5-def6-4699-9696-3c24fce26023
 ---
-
 # Rebuild and update after every task
 
 When you finish any task that changes code, config or anything else the running app uses, rebuild and update the local install before you report back. Run commands from the repo root.

@@ -20,6 +20,7 @@ import { SettingsPage } from '@renderer/pages/SettingsPage'
 
 import { AboutPage } from '@renderer/pages/AboutPage'
 import { InstructionsPage } from '@renderer/pages/InstructionsPage'
+import { HubPage } from '@renderer/pages/HubPage'
 import { MessageModal } from '@renderer/components/MessageModal'
 import { applyTheme } from '@renderer/lib/themes'
 
@@ -144,6 +145,12 @@ export default function App() {
       case 'settings':
 
         return <SettingsPage />
+
+      case 'hub':
+
+        return <HubPage />
+
+
 
       case 'instructions':
 
